@@ -1,0 +1,7 @@
+A1 Standard_1_zi 102.5 0
+B2 Full-pass 350 1
+C3 Backstage 500 1
+D4 Secret_Event 200 0
+E5 VIP_1_zi 250 1
+F6 Student_Pass 80 0
+dbh 5 0 1
